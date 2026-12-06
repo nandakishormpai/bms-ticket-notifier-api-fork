@@ -78,7 +78,7 @@
       "date": "20261220",
       "cat": "EXECUTIVE",
       "price": "295.00",
-      "status": "3"
+      "status": "2"
     },
     "AMBH|123731|20261217|GOLD": {
       "venue": "AMB Cinemas: Gachibowli",
@@ -119,15 +119,23 @@
       "cat": "EXECUTIVE",
       "price": "295.00",
       "status": "3"
+    },
+    "PRHN|260076|20261221|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "08:10 AM",
+      "date": "20261221",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
     }
   },
   "dates": {
-    "20261217": "BOOKABLE",
+    "20261217": "AVAILABLE",
     "20261218": "AVAILABLE",
     "20261219": "AVAILABLE",
     "20261220": "AVAILABLE",
     "20261221": "AVAILABLE",
-    "20261222": "AVAILABLE",
+    "20261222": "BOOKABLE",
     "20261223": "AVAILABLE"
   }
 }
