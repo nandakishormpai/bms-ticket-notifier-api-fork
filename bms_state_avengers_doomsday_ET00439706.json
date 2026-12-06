@@ -63,6 +63,14 @@
       "cat": "LOUNGERS",
       "price": "295.00",
       "status": "1"
+    },
+    "PRHN|260072|20261219|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "08:10 AM",
+      "date": "20261219",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
     }
   },
   "dates": {
