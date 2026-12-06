@@ -79,14 +79,46 @@
       "cat": "EXECUTIVE",
       "price": "295.00",
       "status": "3"
+    },
+    "AMBH|123731|20261217|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "03:50 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "1"
+    },
+    "AMBH|123731|20261217|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "03:50 PM",
+      "date": "20261217",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|123733|20261217|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "10:05 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "1"
+    },
+    "AMBH|123733|20261217|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "10:05 PM",
+      "date": "20261217",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "3"
     }
   },
   "dates": {
-    "20261217": "AVAILABLE",
+    "20261217": "BOOKABLE",
     "20261218": "AVAILABLE",
     "20261219": "AVAILABLE",
     "20261220": "AVAILABLE",
-    "20261221": "BOOKABLE",
+    "20261221": "AVAILABLE",
     "20261222": "AVAILABLE",
     "20261223": "AVAILABLE"
   }
