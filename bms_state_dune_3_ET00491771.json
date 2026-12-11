@@ -295,15 +295,95 @@
       "cat": "GOLD",
       "price": "295.00",
       "status": "3"
+    },
+    "PVUM|31872|20261219|RECLINER": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "10:05 AM",
+      "date": "20261219",
+      "cat": "RECLINER",
+      "price": "354.00",
+      "status": "3"
+    },
+    "PVUM|31872|20261219|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "10:05 AM",
+      "date": "20261219",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|31873|20261219|RECLINER": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "01:15 PM",
+      "date": "20261219",
+      "cat": "RECLINER",
+      "price": "354.00",
+      "status": "3"
+    },
+    "PVUM|31873|20261219|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "01:15 PM",
+      "date": "20261219",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|31874|20261219|RECLINER": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "04:25 PM",
+      "date": "20261219",
+      "cat": "RECLINER",
+      "price": "354.00",
+      "status": "3"
+    },
+    "PVUM|31874|20261219|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "04:25 PM",
+      "date": "20261219",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|31875|20261219|RECLINER": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "07:35 PM",
+      "date": "20261219",
+      "cat": "RECLINER",
+      "price": "354.00",
+      "status": "3"
+    },
+    "PVUM|31875|20261219|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "07:35 PM",
+      "date": "20261219",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|31876|20261219|RECLINER": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "10:45 PM",
+      "date": "20261219",
+      "cat": "RECLINER",
+      "price": "354.00",
+      "status": "3"
+    },
+    "PVUM|31876|20261219|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "10:45 PM",
+      "date": "20261219",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
     }
   },
   "dates": {
     "20261216": "AVAILABLE",
     "20261217": "AVAILABLE",
     "20261218": "AVAILABLE",
-    "20261219": "AVAILABLE",
+    "20261219": "BOOKABLE",
     "20261220": "AVAILABLE",
-    "20261221": "BOOKABLE",
+    "20261221": "AVAILABLE",
     "20261222": "AVAILABLE",
     "20261223": "AVAILABLE",
     "20261225": "AVAILABLE",
