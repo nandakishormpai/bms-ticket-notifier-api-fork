@@ -278,7 +278,7 @@
       "date": "20261227",
       "cat": "GOLD",
       "price": "295.00",
-      "status": "3"
+      "status": "2"
     },
     "PRHN|260197|20261227|GOLD": {
       "venue": "Prasads Multiplex: Hyderabad",
@@ -286,7 +286,7 @@
       "date": "20261227",
       "cat": "GOLD",
       "price": "295.00",
-      "status": "3"
+      "status": "2"
     },
     "PRHN|260199|20261227|GOLD": {
       "venue": "Prasads Multiplex: Hyderabad",
@@ -307,8 +307,8 @@
     "20261222": "AVAILABLE",
     "20261223": "AVAILABLE",
     "20261225": "AVAILABLE",
-    "20261226": "BOOKABLE",
-    "20261227": "AVAILABLE",
+    "20261226": "AVAILABLE",
+    "20261227": "BOOKABLE",
     "20261224": "AVAILABLE"
   }
 }
