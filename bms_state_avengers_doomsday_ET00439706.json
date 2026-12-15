@@ -287,6 +287,14 @@
       "cat": "CLASSIC",
       "price": "295.00",
       "status": "3"
+    },
+    "PRHN|260067|20261216|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "11:55 PM",
+      "date": "20261216",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "2"
     }
   },
   "dates": {
