@@ -223,15 +223,79 @@
       "cat": "EXECUTIVE",
       "price": "295.00",
       "status": "1"
+    },
+    "AMBH|124145|20261217|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "10:15 AM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "2"
+    },
+    "AMBH|124145|20261217|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "10:15 AM",
+      "date": "20261217",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|31972|20261217|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "08:50 AM",
+      "date": "20261217",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|31977|20261217|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "09:25 AM",
+      "date": "20261217",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|31973|20261217|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "12:15 PM",
+      "date": "20261217",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|31974|20261217|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "03:40 PM",
+      "date": "20261217",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|31975|20261217|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "07:05 PM",
+      "date": "20261217",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|31976|20261217|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "10:30 PM",
+      "date": "20261217",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
     }
   },
   "dates": {
     "20261217": "AVAILABLE",
     "20261218": "AVAILABLE",
     "20261219": "AVAILABLE",
-    "20261220": "AVAILABLE",
+    "20261220": "BOOKABLE",
     "20261221": "AVAILABLE",
-    "20261222": "BOOKABLE",
+    "20261222": "AVAILABLE",
     "20261223": "AVAILABLE",
     "20261224": "AVAILABLE",
     "20261216": "AVAILABLE"
