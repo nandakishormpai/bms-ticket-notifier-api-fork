@@ -198,7 +198,7 @@
       "date": "20261218",
       "cat": "LOUNGERS",
       "price": "295.00",
-      "status": "3"
+      "status": "2"
     },
     "AMBH|123929|20261218|GOLD": {
       "venue": "AMB Cinemas: Gachibowli",
@@ -294,7 +294,79 @@
       "date": "20261216",
       "cat": "EXECUTIVE",
       "price": "295.00",
+      "status": "1"
+    },
+    "AMBH|124219|20261218|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "09:50 AM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|124219|20261218|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "09:50 AM",
+      "date": "20261218",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|123293|20261218|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "04:50 PM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "295.00",
       "status": "2"
+    },
+    "AMBH|123293|20261218|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "04:50 PM",
+      "date": "20261218",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|123931|20261218|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "10:15 PM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "2"
+    },
+    "AMBH|123931|20261218|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "10:15 PM",
+      "date": "20261218",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|123294|20261218|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "11:00 PM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "2"
+    },
+    "AMBH|123294|20261218|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "11:00 PM",
+      "date": "20261218",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PRHN|260181|20261218|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "10:55 AM",
+      "date": "20261218",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
     }
   },
   "dates": {
@@ -304,8 +376,8 @@
     "20261220": "AVAILABLE",
     "20261221": "AVAILABLE",
     "20261222": "AVAILABLE",
-    "20261223": "AVAILABLE",
+    "20261223": "BOOKABLE",
     "20261224": "AVAILABLE",
-    "20261216": "BOOKABLE"
+    "20261216": "AVAILABLE"
   }
 }
