@@ -326,7 +326,7 @@
       "date": "20261218",
       "cat": "LOUNGERS",
       "price": "295.00",
-      "status": "3"
+      "status": "2"
     },
     "AMBH|123931|20261218|GOLD": {
       "venue": "AMB Cinemas: Gachibowli",
@@ -895,15 +895,55 @@
       "cat": "EXECUTIVE",
       "price": "295.00",
       "status": "3"
+    },
+    "PVUM|31992|20261218|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "08:50 AM",
+      "date": "20261218",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|32002|20261218|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "09:25 AM",
+      "date": "20261218",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|31993|20261218|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "12:15 PM",
+      "date": "20261218",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PRHN|260395|20261222|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "08:00 AM",
+      "date": "20261222",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PRHN|260396|20261222|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "11:00 AM",
+      "date": "20261222",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
     }
   },
   "dates": {
-    "20261217": "BOOKABLE",
+    "20261217": "AVAILABLE",
     "20261218": "AVAILABLE",
     "20261219": "AVAILABLE",
     "20261220": "AVAILABLE",
     "20261221": "AVAILABLE",
-    "20261222": "AVAILABLE",
+    "20261222": "BOOKABLE",
     "20261223": "AVAILABLE",
     "20261224": "AVAILABLE",
     "20261216": "AVAILABLE"
