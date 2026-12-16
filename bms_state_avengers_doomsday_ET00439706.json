@@ -454,7 +454,7 @@
       "date": "20261220",
       "cat": "GOLD",
       "price": "295.00",
-      "status": "2"
+      "status": "1"
     },
     "AMBH|124252|20261220|LOUNGERS": {
       "venue": "AMB Cinemas: Gachibowli",
@@ -478,7 +478,7 @@
       "date": "20261220",
       "cat": "LOUNGERS",
       "price": "295.00",
-      "status": "3"
+      "status": "2"
     },
     "AMBH|123299|20261220|GOLD": {
       "venue": "AMB Cinemas: Gachibowli",
@@ -718,7 +718,7 @@
       "date": "20261220",
       "cat": "GOLD",
       "price": "295.00",
-      "status": "3"
+      "status": "2"
     },
     "AMBH|124257|20261220|LOUNGERS": {
       "venue": "AMB Cinemas: Gachibowli",
@@ -805,6 +805,86 @@
       "time": "12:15 PM",
       "date": "20261222",
       "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|32022|20261220|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "08:50 AM",
+      "date": "20261220",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|32072|20261220|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "09:25 AM",
+      "date": "20261220",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|32023|20261220|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "12:15 PM",
+      "date": "20261220",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|32027|20261221|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "08:50 AM",
+      "date": "20261221",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|32077|20261221|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "09:25 AM",
+      "date": "20261221",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|32028|20261221|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "12:15 PM",
+      "date": "20261221",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|32037|20261223|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "08:50 AM",
+      "date": "20261223",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|32087|20261223|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "09:25 AM",
+      "date": "20261223",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|32038|20261223|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "12:15 PM",
+      "date": "20261223",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PRHN|260370|20261217|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "11:25 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
       "price": "295.00",
       "status": "3"
     }
