@@ -310,7 +310,7 @@
       "date": "20261218",
       "cat": "LOUNGERS",
       "price": "295.00",
-      "status": "3"
+      "status": "2"
     },
     "AMBH|123293|20261218|GOLD": {
       "venue": "AMB Cinemas: Gachibowli",
@@ -534,7 +534,7 @@
       "date": "20261220",
       "cat": "EXECUTIVE",
       "price": "295.00",
-      "status": "3"
+      "status": "2"
     },
     "PRHN|260323|20261220|EXECUTIVE": {
       "venue": "Prasads Multiplex: Hyderabad",
@@ -647,13 +647,53 @@
       "cat": "EXECUTIVE",
       "price": "295.00",
       "status": "2"
+    },
+    "AMBH|123913|20261217|PLATINUM": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "07:00 AM",
+      "date": "20261217",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "1"
+    },
+    "AMBH|123912|20261217|PLATINUM": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "10:10 AM",
+      "date": "20261217",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "1"
+    },
+    "AMBH|124146|20261217|SEMI RECLINER": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "01:35 PM",
+      "date": "20261217",
+      "cat": "SEMI RECLINER",
+      "price": "350.00",
+      "status": "1"
+    },
+    "AMBH|123291|20261217|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "04:40 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "2"
+    },
+    "AMBH|123291|20261217|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "04:40 PM",
+      "date": "20261217",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "3"
     }
   },
   "dates": {
-    "20261217": "BOOKABLE",
+    "20261217": "AVAILABLE",
     "20261218": "AVAILABLE",
     "20261219": "AVAILABLE",
-    "20261220": "AVAILABLE",
+    "20261220": "BOOKABLE",
     "20261221": "AVAILABLE",
     "20261222": "AVAILABLE",
     "20261223": "AVAILABLE",
