@@ -1111,16 +1111,32 @@
       "cat": "PLATINUM",
       "price": "350.00",
       "status": "1"
+    },
+    "AMBH|124330|20261223|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "04:30 PM",
+      "date": "20261223",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|124330|20261223|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "04:30 PM",
+      "date": "20261223",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "3"
     }
   },
   "dates": {
-    "20261217": "BOOKABLE",
+    "20261217": "AVAILABLE",
     "20261218": "AVAILABLE",
     "20261219": "AVAILABLE",
     "20261220": "AVAILABLE",
     "20261221": "AVAILABLE",
     "20261222": "AVAILABLE",
-    "20261223": "AVAILABLE",
+    "20261223": "BOOKABLE",
     "20261224": "AVAILABLE",
     "20261216": "AVAILABLE"
   }
