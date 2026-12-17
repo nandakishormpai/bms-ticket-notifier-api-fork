@@ -1095,6 +1095,14 @@
       "cat": "PLATINUM",
       "price": "350.00",
       "status": "1"
+    },
+    "AMBH|124284|20261217|SEMI RECLINER": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "07:45 PM",
+      "date": "20261217",
+      "cat": "SEMI RECLINER",
+      "price": "350.00",
+      "status": "2"
     }
   },
   "dates": {
