@@ -6,7 +6,7 @@
       "date": "20261219",
       "cat": "GOLD",
       "price": "295.00",
-      "status": "2"
+      "status": "1"
     },
     "AMBH|122911|20261219|LOUNGERS": {
       "venue": "AMB Cinemas: Gachibowli",
@@ -190,7 +190,7 @@
       "date": "20261221",
       "cat": "GOLD",
       "price": "295.00",
-      "status": "1"
+      "status": "2"
     },
     "PRHN|259648|20261222|GOLD": {
       "venue": "Prasads Multiplex: Hyderabad",
@@ -198,7 +198,7 @@
       "date": "20261222",
       "cat": "GOLD",
       "price": "295.00",
-      "status": "1"
+      "status": "2"
     },
     "PRHN|259654|20261223|GOLD": {
       "venue": "Prasads Multiplex: Hyderabad",
@@ -382,7 +382,7 @@
       "date": "20261218",
       "cat": "RECLINER",
       "price": "354.00",
-      "status": "2"
+      "status": "1"
     },
     "PVUM|31867|20261218|CLASSIC": {
       "venue": "PVR: Musarambagh, Hyderabad",
