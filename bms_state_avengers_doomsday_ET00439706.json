@@ -614,7 +614,7 @@
       "date": "20261219",
       "cat": "GOLD",
       "price": "295.00",
-      "status": "2"
+      "status": "1"
     },
     "AMBH|124249|20261219|LOUNGERS": {
       "venue": "AMB Cinemas: Gachibowli",
@@ -1158,7 +1158,15 @@
       "date": "20261218",
       "cat": "PLATINUM",
       "price": "350.00",
-      "status": "2"
+      "status": "1"
+    },
+    "AMBH|124367|20261218|SEMI RECLINER": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "01:40 PM",
+      "date": "20261218",
+      "cat": "SEMI RECLINER",
+      "price": "350.00",
+      "status": "1"
     }
   },
   "dates": {
