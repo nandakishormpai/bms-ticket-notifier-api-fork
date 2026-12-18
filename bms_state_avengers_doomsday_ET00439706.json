@@ -494,7 +494,7 @@
       "date": "20261220",
       "cat": "LOUNGERS",
       "price": "295.00",
-      "status": "2"
+      "status": "1"
     },
     "AMBH|124256|20261220|GOLD": {
       "venue": "AMB Cinemas: Gachibowli",
@@ -830,7 +830,7 @@
       "date": "20261220",
       "cat": "CLASSIC",
       "price": "295.00",
-      "status": "3"
+      "status": "2"
     },
     "PVUM|32027|20261221|CLASSIC": {
       "venue": "PVR: Musarambagh, Hyderabad",
@@ -1203,9 +1203,9 @@
   },
   "dates": {
     "20261217": "AVAILABLE",
-    "20261218": "BOOKABLE",
+    "20261218": "AVAILABLE",
     "20261219": "AVAILABLE",
-    "20261220": "AVAILABLE",
+    "20261220": "BOOKABLE",
     "20261221": "AVAILABLE",
     "20261222": "AVAILABLE",
     "20261223": "AVAILABLE",
