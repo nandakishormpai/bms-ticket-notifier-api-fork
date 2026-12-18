@@ -1183,6 +1183,22 @@
       "cat": "PLATINUM",
       "price": "350.00",
       "status": "1"
+    },
+    "AMBH|123578|20261218|SEMI RECLINER": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "07:35 PM",
+      "date": "20261218",
+      "cat": "SEMI RECLINER",
+      "price": "350.00",
+      "status": "1"
+    },
+    "AMBH|124156|20261218|PLATINUM": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "07:40 PM",
+      "date": "20261218",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "1"
     }
   },
   "dates": {
