@@ -782,7 +782,7 @@
       "date": "20261219",
       "cat": "CLASSIC",
       "price": "295.00",
-      "status": "3"
+      "status": "2"
     },
     "PVUM|32032|20261222|CLASSIC": {
       "venue": "PVR: Musarambagh, Hyderabad",
@@ -1212,8 +1212,8 @@
   "dates": {
     "20261217": "AVAILABLE",
     "20261218": "BOOKABLE",
-    "20261219": "AVAILABLE",
-    "20261220": "BOOKABLE",
+    "20261219": "BOOKABLE",
+    "20261220": "AVAILABLE",
     "20261221": "AVAILABLE",
     "20261222": "AVAILABLE",
     "20261223": "AVAILABLE",
