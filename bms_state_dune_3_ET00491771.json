@@ -638,7 +638,7 @@
       "date": "20261219",
       "cat": "GOLD",
       "price": "295.00",
-      "status": "1"
+      "status": "2"
     },
     "ALUC|8074|20261220|GOLD": {
       "venue": "ALLU Cinemas: Kokapet",
@@ -1061,8 +1061,8 @@
     "20261216": "BOOKABLE",
     "20261217": "AVAILABLE",
     "20261218": "AVAILABLE",
-    "20261219": "AVAILABLE",
-    "20261220": "BOOKABLE",
+    "20261219": "BOOKABLE",
+    "20261220": "AVAILABLE",
     "20261221": "AVAILABLE",
     "20261222": "AVAILABLE",
     "20261223": "AVAILABLE",
