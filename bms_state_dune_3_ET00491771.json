@@ -1054,14 +1054,14 @@
       "date": "20261219",
       "cat": "PLATINUM",
       "price": "350.00",
-      "status": "2"
+      "status": "1"
     }
   },
   "dates": {
     "20261216": "BOOKABLE",
     "20261217": "AVAILABLE",
     "20261218": "AVAILABLE",
-    "20261219": "AVAILABLE",
+    "20261219": "BOOKABLE",
     "20261220": "AVAILABLE",
     "20261221": "AVAILABLE",
     "20261222": "AVAILABLE",
@@ -1069,6 +1069,6 @@
     "20261225": "NOT_OPEN",
     "20261226": "AVAILABLE",
     "20261227": "AVAILABLE",
-    "20261224": "BOOKABLE"
+    "20261224": "AVAILABLE"
   }
 }
