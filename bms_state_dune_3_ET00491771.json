@@ -526,7 +526,7 @@
       "date": "20261220",
       "cat": "RECLINER",
       "price": "354.00",
-      "status": "3"
+      "status": "2"
     },
     "PVUM|31881|20261220|CLASSIC": {
       "venue": "PVR: Musarambagh, Hyderabad",
@@ -1161,11 +1161,11 @@
     "20261220": "AVAILABLE",
     "20261221": "AVAILABLE",
     "20261222": "AVAILABLE",
-    "20261223": "BOOKABLE",
+    "20261223": "AVAILABLE",
     "20261225": "AVAILABLE",
     "20261226": "AVAILABLE",
     "20261227": "AVAILABLE",
-    "20261224": "AVAILABLE",
+    "20261224": "BOOKABLE",
     "20261228": "AVAILABLE",
     "20261229": "AVAILABLE",
     "20261230": "AVAILABLE"
