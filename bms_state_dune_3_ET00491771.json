@@ -198,7 +198,7 @@
       "date": "20261222",
       "cat": "GOLD",
       "price": "295.00",
-      "status": "1"
+      "status": "2"
     },
     "PRHN|259654|20261223|GOLD": {
       "venue": "Prasads Multiplex: Hyderabad",
@@ -1063,6 +1063,22 @@
       "cat": "PLATINUM",
       "price": "350.00",
       "status": "1"
+    },
+    "ALUC|8139|20261222|PLATINUM": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "04:50 PM",
+      "date": "20261222",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "3"
+    },
+    "ALUC|8139|20261222|GOLD": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "04:50 PM",
+      "date": "20261222",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
     }
   },
   "dates": {
@@ -1070,13 +1086,13 @@
     "20261217": "AVAILABLE",
     "20261218": "AVAILABLE",
     "20261219": "AVAILABLE",
-    "20261220": "BOOKABLE",
+    "20261220": "AVAILABLE",
     "20261221": "AVAILABLE",
     "20261222": "AVAILABLE",
     "20261223": "AVAILABLE",
     "20261225": "AVAILABLE",
     "20261226": "AVAILABLE",
-    "20261227": "AVAILABLE",
+    "20261227": "BOOKABLE",
     "20261224": "AVAILABLE"
   }
 }
