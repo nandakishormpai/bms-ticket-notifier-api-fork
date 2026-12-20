@@ -1143,6 +1143,14 @@
       "cat": "PLATINUM",
       "price": "350.00",
       "status": "1"
+    },
+    "AMBH|122924|20261220|PLATINUM": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "07:55 PM",
+      "date": "20261220",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "2"
     }
   },
   "dates": {
@@ -1154,8 +1162,8 @@
     "20261221": "AVAILABLE",
     "20261222": "AVAILABLE",
     "20261223": "AVAILABLE",
-    "20261225": "BOOKABLE",
-    "20261226": "AVAILABLE",
+    "20261225": "AVAILABLE",
+    "20261226": "BOOKABLE",
     "20261227": "AVAILABLE",
     "20261224": "AVAILABLE",
     "20261228": "AVAILABLE",
