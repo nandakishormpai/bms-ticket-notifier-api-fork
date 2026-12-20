@@ -830,7 +830,7 @@
       "date": "20261220",
       "cat": "CLASSIC",
       "price": "295.00",
-      "status": "2"
+      "status": "1"
     },
     "PVUM|32027|20261221|CLASSIC": {
       "venue": "PVR: Musarambagh, Hyderabad",
@@ -1262,7 +1262,7 @@
       "date": "20261220",
       "cat": "PLATINUM",
       "price": "350.00",
-      "status": "2"
+      "status": "1"
     }
   },
   "dates": {
