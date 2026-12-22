@@ -1311,6 +1311,14 @@
       "cat": "CLASSIC",
       "price": "295.00",
       "status": "3"
+    },
+    "ALUC|8101|20261222|PLATINUM": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "07:30 PM",
+      "date": "20261222",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "2"
     }
   },
   "dates": {
@@ -1322,9 +1330,9 @@
     "20261221": "AVAILABLE",
     "20261222": "AVAILABLE",
     "20261223": "AVAILABLE",
-    "20261225": "BOOKABLE",
+    "20261225": "AVAILABLE",
     "20261226": "AVAILABLE",
-    "20261227": "AVAILABLE",
+    "20261227": "BOOKABLE",
     "20261224": "AVAILABLE",
     "20261228": "AVAILABLE",
     "20261229": "AVAILABLE",
