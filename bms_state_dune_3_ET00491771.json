@@ -1223,6 +1223,94 @@
       "cat": "PLATINUM",
       "price": "350.00",
       "status": "2"
+    },
+    "AMBH|124389|20261224|PLATINUM": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "09:40 AM",
+      "date": "20261224",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "1"
+    },
+    "AMBH|124389|20261224|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "09:40 AM",
+      "date": "20261224",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|124389|20261224|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "09:40 AM",
+      "date": "20261224",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|124410|20261224|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "01:05 PM",
+      "date": "20261224",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|124410|20261224|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "01:05 PM",
+      "date": "20261224",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|124390|20261224|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "07:20 PM",
+      "date": "20261224",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|124390|20261224|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "07:20 PM",
+      "date": "20261224",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|124391|20261224|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "10:25 PM",
+      "date": "20261224",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|124391|20261224|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "10:25 PM",
+      "date": "20261224",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|32196|20261224|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "01:05 PM",
+      "date": "20261224",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PVUM|32198|20261224|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "07:25 PM",
+      "date": "20261224",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "3"
     }
   },
   "dates": {
@@ -1235,8 +1323,8 @@
     "20261222": "AVAILABLE",
     "20261223": "AVAILABLE",
     "20261225": "AVAILABLE",
-    "20261226": "AVAILABLE",
-    "20261227": "BOOKABLE",
+    "20261226": "BOOKABLE",
+    "20261227": "AVAILABLE",
     "20261224": "AVAILABLE",
     "20261228": "AVAILABLE",
     "20261229": "AVAILABLE",
