@@ -1302,7 +1302,7 @@
       "date": "20261223",
       "cat": "SEMI RECLINER",
       "price": "350.00",
-      "status": "3"
+      "status": "2"
     },
     "AMBH|124332|20261223|GOLD": {
       "venue": "AMB Cinemas: Gachibowli",
@@ -1391,8 +1391,8 @@
     "20261219": "BOOKABLE",
     "20261220": "AVAILABLE",
     "20261221": "BOOKABLE",
-    "20261222": "BOOKABLE",
-    "20261223": "AVAILABLE",
+    "20261222": "AVAILABLE",
+    "20261223": "BOOKABLE",
     "20261224": "NOT_OPEN",
     "20261216": "AVAILABLE",
     "20261225": "NOT_OPEN",
