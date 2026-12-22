@@ -670,7 +670,7 @@
       "date": "20261223",
       "cat": "GOLD",
       "price": "295.00",
-      "status": "3"
+      "status": "2"
     },
     "PRHN|259644|20261221|GOLD": {
       "venue": "Prasads Multiplex: Hyderabad",
@@ -1206,7 +1206,7 @@
       "date": "20261222",
       "cat": "PLATINUM",
       "price": "350.00",
-      "status": "2"
+      "status": "1"
     },
     "ALUC|8167|20261224|GOLD": {
       "venue": "ALLU Cinemas: Kokapet",
