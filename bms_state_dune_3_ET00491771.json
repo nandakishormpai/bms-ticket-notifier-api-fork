@@ -1214,7 +1214,7 @@
       "date": "20261224",
       "cat": "GOLD",
       "price": "295.00",
-      "status": "2"
+      "status": "3"
     },
     "AMBH|124292|20261222|PLATINUM": {
       "venue": "AMB Cinemas: Gachibowli",
@@ -1415,6 +1415,14 @@
       "cat": "PLATINUM",
       "price": "350.00",
       "status": "1"
+    },
+    "ALUC|8167|20261224|PLATINUM": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:25 PM",
+      "date": "20261224",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "1"
     }
   },
   "dates": {
@@ -1427,9 +1435,9 @@
     "20261222": "BOOKABLE",
     "20261223": "AVAILABLE",
     "20261225": "AVAILABLE",
-    "20261226": "BOOKABLE",
+    "20261226": "AVAILABLE",
     "20261227": "AVAILABLE",
-    "20261224": "AVAILABLE",
+    "20261224": "BOOKABLE",
     "20261228": "AVAILABLE",
     "20261229": "AVAILABLE",
     "20261230": "AVAILABLE"
