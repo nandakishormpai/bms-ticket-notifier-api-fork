@@ -1663,6 +1663,30 @@
       "cat": "CLASSIC",
       "price": "199.00",
       "status": "3"
+    },
+    "PVUM|32221|20261225|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "04:25 PM",
+      "date": "20261225",
+      "cat": "CLASSIC",
+      "price": "199.00",
+      "status": "3"
+    },
+    "PVUM|32223|20261225|CLASSIC": {
+      "venue": "PVR: Musarambagh, Hyderabad",
+      "time": "10:45 PM",
+      "date": "20261225",
+      "cat": "CLASSIC",
+      "price": "199.00",
+      "status": "3"
+    },
+    "AMBH|124568|20261227|PLATINUM": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "11:10 PM",
+      "date": "20261227",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "2"
     }
   },
   "dates": {
