@@ -1479,6 +1479,70 @@
       "cat": "PLATINUM",
       "price": "350.00",
       "status": "1"
+    },
+    "AMBH|124520|20261226|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "09:45 AM",
+      "date": "20261226",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|124520|20261226|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "09:45 AM",
+      "date": "20261226",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|124521|20261226|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "12:50 PM",
+      "date": "20261226",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|124521|20261226|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "12:50 PM",
+      "date": "20261226",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|124509|20261226|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "07:30 PM",
+      "date": "20261226",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|124509|20261226|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "07:30 PM",
+      "date": "20261226",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|124515|20261226|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "11:10 PM",
+      "date": "20261226",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "AMBH|124515|20261226|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "11:10 PM",
+      "date": "20261226",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "3"
     }
   },
   "dates": {
@@ -1492,8 +1556,8 @@
     "20261223": "AVAILABLE",
     "20261225": "AVAILABLE",
     "20261226": "AVAILABLE",
-    "20261227": "AVAILABLE",
-    "20261224": "BOOKABLE",
+    "20261227": "BOOKABLE",
+    "20261224": "AVAILABLE",
     "20261228": "AVAILABLE",
     "20261229": "AVAILABLE",
     "20261230": "AVAILABLE",
