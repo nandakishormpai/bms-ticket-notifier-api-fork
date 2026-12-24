@@ -1622,7 +1622,7 @@
       "date": "20261225",
       "cat": "GOLD",
       "price": "295.00",
-      "status": "2"
+      "status": "1"
     },
     "AMBH|124439|20261225|LOUNGERS": {
       "venue": "AMB Cinemas: Gachibowli",
@@ -1683,8 +1683,8 @@
     "20261223": "BOOKABLE",
     "20261224": "AVAILABLE",
     "20261216": "AVAILABLE",
-    "20261225": "AVAILABLE",
-    "20261226": "BOOKABLE",
+    "20261225": "BOOKABLE",
+    "20261226": "AVAILABLE",
     "20261227": "AVAILABLE",
     "20261228": "NOT_OPEN",
     "20261229": "NOT_OPEN",
