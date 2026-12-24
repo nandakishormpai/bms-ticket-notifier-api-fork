@@ -1647,6 +1647,14 @@
       "cat": "LOUNGERS",
       "price": "295.00",
       "status": "3"
+    },
+    "AMBH|124357|20261224|PLATINUM": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "07:25 PM",
+      "date": "20261224",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "1"
     }
   },
   "dates": {
@@ -1657,9 +1665,9 @@
     "20261221": "BOOKABLE",
     "20261222": "AVAILABLE",
     "20261223": "BOOKABLE",
-    "20261224": "AVAILABLE",
+    "20261224": "BOOKABLE",
     "20261216": "AVAILABLE",
-    "20261225": "BOOKABLE",
+    "20261225": "AVAILABLE",
     "20261226": "AVAILABLE",
     "20261227": "AVAILABLE",
     "20261228": "NOT_OPEN",
