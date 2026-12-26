@@ -1711,6 +1711,14 @@
       "cat": "PLATINUM",
       "price": "350.00",
       "status": "1"
+    },
+    "ALUC|8219|20261226|PLATINUM": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:20 PM",
+      "date": "20261226",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "1"
     }
   },
   "dates": {
