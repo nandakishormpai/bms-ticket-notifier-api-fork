@@ -1622,7 +1622,7 @@
       "date": "20261227",
       "cat": "GOLD",
       "price": "295.00",
-      "status": "2"
+      "status": "1"
     },
     "AMBH|124562|20261227|LOUNGERS": {
       "venue": "AMB Cinemas: Gachibowli",
@@ -1726,7 +1726,7 @@
       "date": "20261227",
       "cat": "PLATINUM",
       "price": "350.00",
-      "status": "2"
+      "status": "1"
     }
   },
   "dates": {
